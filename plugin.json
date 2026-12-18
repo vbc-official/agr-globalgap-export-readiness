@@ -1,0 +1,17 @@
+{
+  "name": "agr-globalgap-export-readiness",
+  "displayName": "Hoàn thiện tiêu chuẩn GlobalG.A.P phục vụ xuất khẩu nông sản",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/agr-globalgap-export-readiness",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Hoàn thiện tiêu chuẩn GlobalG.A.P phục vụ xuất khẩu nông sản - rà soát, nâng cấp hệ thống quản lý trang trại theo tiêu chuẩn GlobalG | AI Skill Nông nghiệp OCOP & ESG",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill agr-globalgap-export-readiness cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho agr-globalgap-export-readiness"
+  ]
+}
